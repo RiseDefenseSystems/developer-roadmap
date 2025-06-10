@@ -54,7 +54,7 @@
     "node-html-parser": "^6.1.13",
     "npm-check-updates": "^17.0.0",
     "playwright": "^1.45.3",
-    "prismjs": "^1.29.0",
+    "prismjs": "^1.30.0",
     "react": "^18.3.1",
     "react-calendar-heatmap": "^1.9.0",
     "react-confetti": "^6.1.0",
